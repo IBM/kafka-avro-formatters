@@ -60,7 +60,7 @@ import io.apicurio.registry.serde.Legacy4ByteIdHandler;
 
 public class TestRunner {
 
-    private static KafkaContainer kafka = new KafkaContainer("apache/kafka:3.9.2");
+    private static KafkaContainer kafka = new KafkaContainer("apache/kafka:4.2.2");
     private static ApicurioContainer schemaregistry = new ApicurioContainer();
     private static EemServer eem = new EemServer();
 
